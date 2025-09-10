@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Client PC to unlock: ssh -i unlock_dropbear -p 2222 root@10.0.0.101
+# Client PC to unlock: ssh -i unlock_dropbear -p 2222 root@10.0.0.99
 # Add 'net.ifnames=0' parameter to /etc/default/grub to disable predictable network interface names (e.g., eth0 instead of enx...).
 
 # Check if running as root
